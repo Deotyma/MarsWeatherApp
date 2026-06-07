@@ -29,8 +29,9 @@ const styles = StyleSheet.create({
     backgroundColor: 'rgba(0, 0, 0, 0.5)',
     padding: 20,
     borderRadius: 10,
-    justifyContent: 'start',
+    justifyContent: 'center',
     alignItems: 'center',
+    marginTop: 80,
   },
   sol: {
     color: '#ffffff',

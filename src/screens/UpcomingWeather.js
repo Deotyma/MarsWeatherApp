@@ -8,7 +8,7 @@ const DATA = [
 ];
 
 const Item = ({sol, date, high, low}) => (
-  <View>
+  <View style={styles.item}>
     <Text style={styles.sol}>Sol {sol}</Text>
     <Text style={styles.date}>{date}</Text>
     <Text style={styles.tmp}>High: {high}°F</Text>
@@ -52,6 +52,12 @@ const styles = StyleSheet.create({
     color: '#ffffff',
     fontSize: 24,
     fontWeight: '600'
+  },
+  item: {
+    marginHorizontal: 12,
+    backgroundColor: 'rgba(255, 255, 255, 0.1)',
+    padding: 14,
+    borderRadius: 8,
   },
   sol: {
     color: '#ffffff',
